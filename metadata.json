@@ -1,0 +1,6 @@
+{
+  "name": "Nexus AI Commerce",
+  "description": "A premium, futuristic AI-powered eCommerce experience featuring real-time AI negotiation, smart voice commands, price analysis, personalized chatbots, and mood-based immersive shopping.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
